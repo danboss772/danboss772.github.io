@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Authors</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+  * {
+  box-sizing: border-box;
+  /* outline: 1px solid red; */
+}
+  
+  	html, body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+main {
+	flex: 1 0 auto;
+}
+
+body {
+  min-height: 100vh;
+  background-image: url('images/Prague.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.text{
+	padding: 0px 20px;
+}
+
+.links{
+	background-color:white;
+	width: 35%;
+	padding: 5px 0;
+}
+
+table {
+	width: 50%;
+}
+
+h1 {
+  color: blue;
+}
+p {
+  color: black;
+}
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.inside_table {
+	color: white;
+  	font-weight: bold;
+}
+
+.site-footer {
+  width: 100%;
+  background-color: lightblue;
+  background-size: cover;
+  background-position: center;
+  padding: 40px 20px;
+  color: white;
+  text-align: left;
+  bottom: 0;
+  left: 0;
+  margin-top: auto;
+  flex-shrink: 0;
+  margin-top: auto;
+}
+
+@media (max-width: 600px) {
+  .links {
+    width: 90%;
+  }
+  table {
+    width: 100%;
+    table-layout: fixed;
+  }
+  .text {
+    padding: 0 10px;
+  }
+  .site-footer {
+    padding: 20px 10px;
+  }
+}
+	.box-not-to-be-seen {
+  		display: none;
+	}
+
+	@media (width: 820px) {
+  	.box-not-to-be-seen {
+	    display: block;
+	    width: 90%;
+	    padding: 15px;
+	    background-color: white;
+	    border: 1px solid #333;
+	    margin: 0 auto 20px;
+	    box-sizing: border-box;
+  		}
+  		img {
+  width: 35%;
+  height: auto;
+}
+	}
+	
+	
+
+        .box {
+            width: 90%;
+            padding: 15px;
+            background-color: white;
+            border: 1px solid #333;
+            margin: 0 auto 20px;
+    	    box-sizing: border-box;
+    	    
+    	    img {
+  width: 50%;
+  height: auto;
+}
+        }
+        body {
+  	    background-color: white;
+  	    color: black;
+	}
+
+	.dark-mode {
+            background-color: black;
+  	    color: white;
+  	    .box {
+  	    	border: 1px solid lightblue;
+  	    	background-color: black;
+  	    }
+  	    .box p {
+  	    	color: white;
+  	    }
+	}
+	.topnav {
+ 	    background-color: lightblue;
+  	    display: flex;
+	}
+	.push-right {
+  	    margin-left: auto;
+	}
+	.home {
+	    font-weight: bold;
+	}
+	 .topnav a {
+        padding: 12px 16px;
+        font-size: 18px;
+        color: black;
+        display: inline-block;
+        text-decoration: none;
+        }
+        .box img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    
+}
+
+	.not-to-be-seen { display: none; }
+  @media (width: 820px) {
+    .not-to-be-seen { display: block; }
+  }
+  
+  .ok-link[hidden] { display: none; }
+  
+  .pdf-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  background-color: white;
+  color: #222;
+  text-decoration: none;
+  font-weight: 600;
+  border: 1px solid #d0d7de;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.pdf-link i {
+  font-size: 1.5em;
+  color: #d93025; /* PDF red */
+}
+
+.pdf-link:focus-visible {
+  outline: 2px solid #d93025;
+  outline-offset: 2px;
+}
+
+.expand {
+  background-color: white;
+  border: 1px solid #d0d7de;
+  border-radius: 10px;
+  margin: 10px 0;
+  padding: 0 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  
+  .lyrics p {
+      white-space: pre-line; /* zachová zalomení řádků */
+    }
+}
+
+.expand summary {
+  cursor: pointer;
+  padding: 12px 0;
+  font-weight: 600;
+}
+
+.expand p {
+  margin: 0;
+  padding: 0 0 14px;
+}
+</style>
+
+<script data-goatcounter="https://danboss.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+        
+</head>
+
+
+<body>
+<div class="topnav">
+  	<a href="index.html" class="home">Home</a>
+  	<a href="#" onclick="myFunction(); return false;" class="push-right">Dark theme</a>
+  </div>
+<h1  class="text">Authors</h1>
+<div class="box">
+<p>This site is authored by Mr. Panda. Denys Lytvynenko has never written anything on this website.</p>
+</div>
+
+<div class="box">
+<p>Me at work:</p>
+<img src="images/mr_panda.jpg" alt="panda">
+</div>
+
+<div class="box">
+<h2  class="text">About me</h2>
+<p>Hey, I am Mr. Panda. Denys is my dad. I have been growing up as daddy's boy, daddy says, that when I grow up he will teach me how to be as cool as him. I love my dad and he is very proud of me.</p>
+
+</div>
+
+<div class="box" id="ok-link1" hidden>
+<h2  class="text">About mommy</h2>
+<p>But I have been missing my mom. Dad says that she was really sweet, but unfortunatelly, they stoped talking. If mommy ever sees it, I hope she reads it.</p>
+
+<p>She probably won't find it, but I have at least tried to say what I wanted to say all this time. But if she does, please please please just try to read it. I have written a lot of what I wanted to say and I really tried, please, just try reading it. And if she does, please look at it one more time, because I will be making some changes to it.</p>
+
+<p><b>The only one who can find this is her</b>, because nobody looks at this page when there are no quests. I know she does not like it, but please read this to know what me and Denys wanted to tell her.</p>
+
+</div>
+
+<div id="ok-link" class="box" hidden>
+<h2  class="text">Letter to mommy (remake!)</h2>
+
+<p>There are a lot of things I wanted to tell her. There are a lot of explanations and everything, so I made a letter to her.</p>
+
+<p>DISCLAIMER: Toto je pro slečnu jménem Týnka. Pokud nejste Týnka a myslíte si, že to je pro Vás, tak tomu určitě tak není!</p>
+
+<p>Oooops, pan Panda ti to omylem poslal do zprávy na Messengeru, so check your inbox (A ŽÁDOSTI O ZPRÁVY!!!) a třeba také můžete poslat pandu Denysovi, protože jednu poslal Vám. Nebo idk jestli mě pořád nemáš v blocku na Messengeru.</p>
+
+<p>A pls nezlob se za to, fakt mi trvalo moc dlouho se odvážit to poslat. 🥺🥺🥺</p>
+
+<p>A fakt jsem to chtěl jen zlepšit. 🐼🐼🐼</p>
+
+<p>A actually mi pošli pandu, abych věděl, že jsi to dostala 🐼🐼🐼.</p>
+
+<p>A myslíš si, že bych ti mohl posílat Reelska na ig, kdybychom se nehádalí?</p>
+
+
+<details class = "expand">
+  <summary>Mikuláš</summary>
+  <p>Mikuláš k nám zavítal trochu dřív a pan Panda dostal dárek s Pandou. Děkuji mommy and daddy za něj. Denys řekl, že ty ses také účastnila na dárku. Ale actually Denysův táta to vždy říkal také, po tom co se jeho rodiče rozvedli, tak kupoval dárek a řikal, že to je od něj a od mamky. Každopádně děkuji a doufám, že se jednou s Denysem přestánete hádat.</p>
+
+</details>
+
+
+ 
+
+
+<details class = "expand">
+  <summary>What's your game?</summary>
+  <p><i>Aneb jak zpíval Yzomandias "hatuj hru nehatuj hráče"</i></p>
+  <p>Ok, tak my s Denysem nechápeme, co je tvoje game a proč to děláš. Mysleli jsme si, že buď ho hatuješ a chceš se jenom pokochat, jak špatně dopadl (což tomu tak není). Nebo se chceš zase kamarádit, ale to bys odpověděla na dopis.</p>
+  
+  <p>Takže nechápeme tvojí game. A možná jsi vyhrala tím pádem.</p>
+  
+  <p>A Denys přisáhá, že už sem nebudeme psat updaty, protože ty nereaguješ (Girl, he literally made a whole webpage for you, definetely a keeper, so what's your game here?). Jen si na tebe vzpomněl, protože včera byl u Nikitky na maturáku (neznáš vlastně lore Nikitky, na rozdíl od Adélky je reálný, nejvíc real bro, ale není to Nikita Khruschov). A celkem mu to připomnělo situaci před čtyřmi lety, že také jde o půlnoci z plesu a pohádal se s tebou (ale tentokrát ti nenapsal, protože jsi neodpověděla na předchozí zprávu).</p>
+
+ <p>Jen my už opravdu nevíme, co máme dělat dal a nechápeme, proč ho stalkuješ, když mu neodpovíš ani na dopis. Můžeš také zkusit něco napsat třeba.</p>
+ 
+ <p>A neotravoval by tě a nic by nepsal, kdybys ho nestalkovala. Protože za těch dva roky se smířil, že jsi gone a že nejste v kontaktu, a za tři roky se smířil, že není dobrým přítelem pro tebe, a že život běží dál a že si najde nové, trochu horší kamarádky, a možná někdy i novou, mnohém horší přitelkyni, protože i Denys si zaslouží být loved, když se teď změnil a chová se dobře, ale najednou ses objevila a my nevíme proč a už je to minimálně půl roku vlastně, co to děláš. A na druhou stranu ty si určitě zasloužíš lepší kamarády a mnohém lepšího přítele, než byl Denys tenkrát, a on věří, že teď někoho máš, kdo tě miluje, a moc Vám to přeje, a on už to pochopil, jen škoda, že se nezměnil včas a nebyužil příležitosti.</p>
+ 
+ <p>Proto by bylo hezké to už ukončit (a mohli jste se nehádat i těch půl roku btw). Například že se můžete začít zase bavit, nebo prostě začít se bavit od znova, protože mně přijde, že Vám to spolu moc slušelo a bylo to hezký mezi Vámi a že byste měli tomu ještě dat šanci. Anebo bohužel to ukončit jinak, a to tak, že na něj kompletně zapomeneš (což není dobrý konec, ale aspoň nějaký konec).</p>
+ 
+ <p>Nebo prostě zapomenout na všechno a bavit se spolu jako tenkrát, bylo to moc hezký s tebou (good ending).</p>
+ 
+ <p>Zkratka si musíš odpovědět sama na to, proč to děláš a co je tvým cílem. A pokud je tvým cílem nějak zkazit Denysovi život, tak to není dobrý cíl a prosím ho přehodnoť. Nebo jestli je tvým cílem se vysmívat Denysovi jak dopadl, tak ho prosím také přehodnoť. Bylo by ti přijemné, kdyby to někdo dělal tobě? Kdyby tě nekdo stalkoval? Tak proč to děláš ty? Protože jak vidíš, Denys se to snaží zlepšit a je na tebe moc hodný a má tě rád.</p>
+ 
+ 
+</details>
+
+
+<details class = "expand">
+  <summary>Omluva za dopis</summary>
+  <p>Pls, možná ten dopis, co jsem ti napsal, zní až moc formálně, ale prostě jsem chtěl říct to, že Denys se chtěl omluvit, že mu chybíš a že rád bych se znova bavil, pokud nejsi proti, a že můžeme všichni jít na sushi. 🥺🥺🥺</p>
+  
+</details>
+
+
+<details class = "expand">
+  <summary>Dopis na rozloučenou (a trochu pravdy)</summary>
+  <p>Mílá, *censored*,</p>
+  
+  <p>Chtěl jsem ti napsat tento dopis na rozloučenou, protože věř mi, že jsem se snažil udělat všechno, abychom se znova bavili, ale bohužel to nevyšlo a respektuji tvé přání. Jestli to budeš chtit změnit, tak mi můžeš napsat. A ještě si užij do Vánoc adventní kalendář, kde ti třeba řeknu lore nějakých postav nebo i nějaké další věcí.</p>
+  
+  <p><b>A hlavně se omlouvám, že jsem sem občas dával takové hloupé vtipky. Až pak mě to napadlo, že nemusíš ocenit můj humor a může tě to naštvat. Opravdu se moc omlouvám.</b></p>
+  
+  <p>Nejprve bych se chtěl omluvit, že jsem se tak nehezký choval. Ale jak řikám, už jsem se napravil. Snažil jsem se ti napsat hezké věcí, a doufám, že jsi mi také odpustila.</p>
+  
+  <p>Ještě se omlouvám za tuto stránku a reposty (autistic flirting nebo co to je). Třeba nejsem <i>Arbeitsfrei</i>, nelíbí se mi potetováné ženy s piercingem, actually se mi víc líbí clean girl blondýny, nechtěl bych tetování "insert feet here" na svých lips, jen jsem tě chtěl poštvat. Ale líbí se mi Yzo a chtěl mít lifestyle jako on (koukni se na klip SUERO, tam jsou i Vary a mega chci takový swag a fit). A neplatím si OF AI modelek. A neřidil jsem opilý. Dostal jsem řidičák v zimě, od té doby jsem řidil parkrát, protože podle mamky řidím špatně a i sám to cítím a měl bych vrátit řidičak, až budu mit čas, protože takhle silnice budou bezpečnější. Ale třeba půjdu na Bulhara do O2 arény, jak to včera oznámil, protože znám všechny písničky nazpaměť a vlastně celkem jsem si vzpomínal na tebe, když jsem si ho pouštěl (pusť si Carmex nebo Lily-Rose Depp 🥺🥺🥺). Nebo nejvíc jsem si na tebe vzpomínal u GUFRAU. Teda pokud nepojedu na Erasmus (možná v březnu pojedu). A vlastně i proto jsem se ti snažil říct, že v březnu odjiždím, tak pak nebudeme moci jít na sushi nebo dortík (můžeme teď jestli chceš).+ Nebo jako asi nemusím, kdybychom se bavili, tak bych klidně zůstal, ale musíš si říct. Jo, a ještě jsem si vzpomněl, že jsme literally jako Jimmy a Kim, jestli ses koukala na Better Call Saul (pokud ne, tak se koukni na edity na TikToku, ale je to muj oblibeny serial).</p>
+  
+  <p>Ale opravdu doufám, že ses u toho zasmala (hlavně u těch Reelsek). A díky za Týnku, taky byl to pro mě quest, i když I hate Týnka.</p>
+  
+  <p>Každopádně mám tě moc rád a navždy zůstaneš v mém srdičku, stejně jako tramvaje T3 (protože jsi legendární jako T3 a hezká jako T2). A při prácí s 2D arrays nebude použivat iterátory i,j, ale m,n, protože i,j mi připominájí tebe. Mám tě moc rád.</p>
+  
+  <p>Kdyby ses chtěla zase začit bavit, tak budu moc rád a můžeš mi třeba napsat na Messengeru nebo odblokovat si mě na Instagramu a budu ti občas posílat normální Reelska, třeba s pandou. Ale teď je toho vážně nějak moc a nestíhám sem psat updaty, protože to zabírá hodně času. Přeji, ať se ti daří v životě a omlouvám se, že jsme se potkali ve špatnou chvíli.</p>
+  
+  <p>A pls pokud si to přečteš, tak přečti si to někdy znova, protože nejspíše to ještě updatnu.</p>
+
+</details>
+
+<h2>Každopádně nebylo by lepší, kdybych ti to napsal do zprav a ne sem? 🥺🥺🥺</h2>
+
+</div>
+
+
+<div id="ok-link2" class="box" hidden>
+
+<h2>Adventní kalendář</h2>
+<p>Toto je také pro slečnu jménem Týnka. Pokud si myslíte, že je pro Vás, tak tomu tak není a určitě jsem Vám nepsal do DMs. Please leave jestli nejste Týnka.</p>
+
+<p>Rozhodl jsem se udělat radost pro tvoje stalkování (hehe) a přidat adventní kalendář a možná i odkryt nějkaý lore o sobě (because ty se nechceš bavit, jinak bych ti dal nějaký normální kalendář s čokoladou nebo něco). A asi to teď řeknu, ale mám pro tebe vymyšleno dárek k Vánocům, který nejspíše nestihnu udělat. Chtěl jsem natrenovat AI model, aby ti odpovídal stejně jako já (když se nechceš bavit s reálným Denysem), jako aby byl na tebe moc hodný a aby tě měl moc rád. Ale možná to nestihnu a udělám jen Claude skill "Denys".</p>
+<details class = "expand">
+  <summary>1.</summary>
+  	<h3>Adélka</h3>
+  	<p>Ta nejznámnější postava tady. Ale opravdu přisahám na všechno, že Adélka neexistuje.</p>
+  	
+  	<p><i>Byla jen vtipnou postavou, aby bavila mé kamoše (because každá holka by k sobě chtěla autistického ajťáka 😍😍😍).</i></p>
+  	
+  	<p><b>A actually to sem píšu jen proto, že jsem trochu naštvaný na tebe, protože literally jsem ti napsal dopis na Messenger, do kterého jsem vložil hodně pocitů, a ty jsi mi na něj neodepsala (girl you had a week), proto I am mad (trochu).</b></p>
+  </details>
+  
+  
+  <details class = "expand">
+  <summary>2.</summary>
+  	<p>Toto je stalkovácí adventní kalendář, proto mě napadlo, že musíš najít dnešní věc sama a objeví se tady až po týdnu. Dnes tady měl být lore další postavy, ale můj právní tým ještě dělá poslení korektury textu (je to vtip, nikdo jiný to nečte ani nepíše, ale až to přidám, tak pochopíš proč ten vtip, ale musím to ještě dopsat a nemám čas).</p>
+  	
+  	<p>Každopádně co hledáš? Hledáš nějaký plakát, který dnes byl zveřejněn. Plakát je na nějakou událost, které se účastním i já. Jo, a jsi také zváná.</p>
+  </details>
+  
+   <details class = "expand">
+  <summary>3.překlad</summary>
+  	<p><i>Opravdu jsem hodně unavený z obvodů, technického psání, algoritmů i automatů. Ale i tak to sem dám. Ale dlouho jsem nevěděl, co se dám a myslel jsem si, že dnes je Mikuláš.</i></p>
+  	
+  	<p>Původně to bylo ruský a nápad byl, že si to přeložíš, když je to stalkovácí kalendář (a musí to být trochu quest pro tebe). Ale nevím, jestli jsi to viděla a jestli si to přeložila.</p>
+  	
+  	<p><b>Никитка моя (Nikitka moja)</b></p>
+  	
+  	<p><i>So, I decided that today I’ll write in Russian, because you live in Prague, where most people understand Russian, and you’re also from a city where a lot of Russians live, so I think you’ll understand it too. And really, many of my Czech and Slovak friends speak Russian, and most at least understand a little, and I think you’ve learned it too, living in Prague.</i></p>
+  	
+  	<p>Today’s lore will be about Nikita. Nikitka is my friend from gymnasium; he’s from Odesa, and yes, let’s say he’s not so much Ukrainian as more Jewish. His love for Israel is immeasurable—he even wanted to donate all the money collected at the ball to the IDF.</p>
+  	
+  	<p>The second country after Israel that Nikitka loves most is Germany. Nikita speaks German well, but his attitude toward Germany isn’t entirely unambiguous. Once he drew a swastika in his German notebook, for which he was taken to the principal.</p>
+  	
+  	<p>But we all love Nikitka very much, and all my friends know him.</p>
+  	
+  	<p><b>And now let’s be honest—why I’m writing this in Russian.</b></p>
+  	
+  	<p>And I know that you don’t understand Russian, although for example Mario knows Russian, but he’s the local idiot.</p>
+  	
+  	<p>Damn, I’m actually a little upset. I’ve already tried to do a lot of things so that we could make up, because we were good together and I really have changed. But I understand that you probably don’t want to talk, but I really liked you and you’re really great. 🥺❤️</p>
+  	
+  	<p>And yes, I’m a little angry that you didn’t answer me yesterday. I wanted to make you a cool calendar, but you didn’t answer me yesterday, so I can’t write you some things. (And yes, I really asked Ded Moroz for us to make up, because you were really great.) If you want, I can send you some messages, but now it’s your turn, and you have to answer haha(if you want).</p>
+  	
+  	<p>Oh, by the way, I wrote this in Russian because I wanted to tell you that the quest with Adela was only the tip of the iceberg, and just imagine how much more interesting stuff there’ll be (but I got offended that you’re not answering, so sometimes the solutions will be a little harder, because I got a little offended).</p>
+  	
+  </details>
+  
+  <details class = "expand">
+  <summary>4.</summary>
+  	<p>Bylo to trochu moc, omlouvám se za to.</p>
+  </details>
+  
+  <details class = "expand">
+  <summary>5. opravdová 🐼</summary>
+  	<p>🐼🐼🐼</p>
+  </details>
+
+  <details class = "expand">
+  <summary>6.</summary>
+  	<p>Šestého je Mikuláš, proto, jelikož to je stalkovácí kalendář, tak zkus hádat, co bylo v krabičce s pandou, kterou od Mikuláše dostal pan Panda. (dole máš cute fotečku pana Pandy).</p>
+  	
+  	<p><b>Odpověď: Sluchátka a hrájí celkem dobře (Denys si musel koupit nová sluchatka, i když má Dalli IO6 a AirPody, ale potřebuje něco menšího drátového na notebook a bylo to i s pandou).</b></p>
+  	
+  	<p>Původně tady měla také být poukazka na sushi samozřejmě (ale opravdu bych tě chtěl pozvat a samozřejmě platím), ale zase ti chci říct něco důležitějšího.</p>
+  	
+  	<p>A ještě k té dvojce (druhého prosince) trochu nápověda, tak je tam plakát, že jakoby chodím do studentského divadla a máme premiéru nové hry tento semestr, tak můžeš se také přijít podívat 14.12. na naši škole (nepotřebuješ průkazku a já tě neuvidím, protože je to na chodbě).</p>
+  	
+  	<p>A tím jen chci ukázat, že se nechci hádat dal a prostě se usmířit, a že když tě to zajímá, tak prostě můžeš přijít.</p>
+  	
+  	<p>A koukal jsem se, že mě asi máš v bloku na Messengeru a já trochu nechápu proč. Vždyť vidíš, že se snažím změnit a asi jsem se změnil. A pak jsem se ti i odvážil napsat zprávu, kde to celé vysvětluji a zvu tě na sushi, abychom se konečnš po těch letech usmířili, a určitě jsem tímto nechtěl udělat ještě hůř. A dřiv jsem to rozhodně nezneužival. A včera jsem ti jen napsal přání k svátečku (i s pandou).</p>
+  	
+  	<p>Ano, uznávám, že tato stránka je trochu divná, ale mám takový smysl pro humor, a já si myslel, že ty máš podobný a že ti to také přijde vtipné. Kdyžtak přečti si dopis na rozloučenou, tam to vysvětluji (a na rozloučenou je proto, že jakože nabídl jsem ti, že se můžeme dal bavit, ale ty jsi neodepsala, tak jsem si myslel, že už nechceš).</p>
+  	
+  	<p>A to, že jsem naštvaný nebo že jsi evil, tak to také myslím jako srandu a mám tě rád, ty o tom víš. Jen mě mrzí, že jsem se snažil udělat krok vstřic, ale ty na to nereaguješ.</p>
+  	
+  	<p>A actually zkus to pochopit prosím, jaké je to pro mě. Že já se opravdu snažím být lepší, ale tys mi nikdy nic nenapsala a jen přihlížíš. Pokud chceš, tak můžeš napsat, co přesně ti vadí a co přesně mám změnit (ok, na Instagramu už jsem smazal reposty, to chápu a ty byly pro srandu). <b>A ne, já nejsem gay, jen si dělám srandu.</b>(přečti si dopis na rozloučenou, fakt)</p>
+  	
+  	<p>A ještě ten kalendář mě také bavil, ten Igor Siniak pátého prosince byl pro zlobivé dětí, co si otevírájí dárky dřiv (jakože idk jestli jsi to viděla čtvrtého, ale doufal jsem, že to otevřeš už čtvrtého a bude tam Baronesa místo přání k svátečku). A Igor Siniak je jenom meme, je to tam opravdu pro srandu.</p>
+  	
+  	<p><b>A nevím, jestli v tom mám pokračovat.</b></p>
+  	
+  	<p>Já nevím, jestli mám přidávat něco do kalendáře, i když slibuji, že bych přidaval něco normálního. A hlavně nevím, jak to vidíš ty, jestli bys ještě chtěla dat nějakou šanci našému přátelství.</p>
+  	
+  	<p>Mám celkový nápad, jak by to gradovalo do Vánoc a to tajemství, co se ti budu snažit říct je opravdu zajimavé a (nápověda) je spojené s tebou (ale je to nějaká velká dobrá věc a anonymní určitě), ale přisahám, že budeš hodně překvapená v dobrým.</p>
+  	
+  	<p>Ale já prostě nechci udělat ještě hůř, tak možná zatím sem nebudu nic přidávat, a jestli to budeš chtít vědět, tak mi napiš nebo mi napiš, abych tak nějak pokračoval s tímto kalendářem (protože nevím, jestli tě skutečně baví nebo tě tím jenom otravuji). Nebo mi i napiš, že se ti to nelíbí a že sem nemám dávat nic.</p>
+  	
+  	<p>A třeba mohli jsme to mezi nami vyřešit už v listopadu, kdybychom si napsali a nemuseli bychom se hádat dal a pokračovat v tom, že ti dělám nějaký divný adventní kalendář a ty si mě všude blokuješ, ale pořad mě stalkuješ. Jak jsem psal ve What's your game, tak nechápu, co se tím snažíš získat a možná by to bylo lepší pro nás oba, když si to napišeme a spolu na to přijdeme, co bude dobrý pro nás oba.</p>
+  	
+  	<p>Opravdu tě prosím, abys mi řekla, v čem je problém a jak se mám změnit a hlavne <b>proč mě stalkuješ</b>, Protože jak jsem řikal, že bude to pak lepší pro nás oba. A jak jsem psal ve  What's your game tak už jsem zkusil všechno jak se ti omluvit a jak ti ukázat, že jsem se změnil a že bychom si mohli promluvit. A já ani nevím, proč jsi to začala dělat, jestli kvůli tomu, že se na mě zlobíš nebo kvůli tomu, že se chceš znova bavit. Ale u obou je divné, že jsi mi nikdy nenapsala nazpět (jako pokud by ses zlobila, tak bys napsala už dávno, že co ti píšu za hlouposti, ale pokud by ses chtěla kamarádit, tak bys napsala, že jo, jdeme na sushi nebo to jsem původně myslel tak, že prostě si řekneme "hej, jo, Denys byl hloupý, že se tenkrát s tebou pohádal, ale díky za sushi a ať se ti daři", ale pokud se budeš chtít bavit, tak budu mega moc rád).</p>
+  	
+  	<p>Já si jen opravdu myslím, že bychom si mohli promluvit a že bych mohl udělat jen hůř tím kalendářem. A já nechci udělat ještě hůř než to jak to bylo předtím (minulé tři roky). A nemohu ti sem psat všechny věcí a už by to bylo divné, kdyby se sem dostal někdo jiný. Možná kdybys chtěla, tak odkaz na tuto stránku s kalendářem a panem Pandou si někam uložiš, aby se na ní nedostal nikdo jiný? Připadně ti to psat jinam, ale zase nevím co, protože to nejdůležitější jsem ti poslal na Messengeru do zprav (ten dopis). Ale tam sis mě teď zablokovala a už ani na Messenger ti nemohu napsat.</p>
+  	
+  	<p>A smazal jsem 5., aby to bylo ještě víc anonýmní (snažím se ať to je i tak, ale zkus také prosím pochopit, že nemám jak jinak ti teď napsat a předtím jsem ti také nechtěl psat).</p>
+  	
+  	<p>A jak sem dávám pana Pandu (teda to celé píše pan Panda) tak můžeš vidět, že mi na tobě záleží a asi nechci, aby se na mě pořad zlobila po těch letech (vlastně důkaz toho, že pan Panda pořad ještě žije se mnou je to, že tě mám rád). A hrníček taky mám, teda teď z toho pije pan Panda (protože mně by bylo blbý teď z toho pit, když jsme se pohádali, ale pana Pandu máš určitě ráda).</p>
+  	
+  	<p>Jo, a mám tě rád a moc se omlouvám za všechno 🥺🥺🥺🫶🫶🫶. A také jsem prosil u Mikuláše, abychom se spolu nehádali, protože mně na tom opravdu záleží (actually jsem prosil, abychom se zase bavili jako dřiv).</p>
+  	
+  	<p>A o pana Pandu je postaráno-he is living his best life (a doufáme, že pan Vlk také).</p>
+  	<img src="images/panda_Mikulas.jpg" alt="living_his_best_life">
+  </details>
+  
+   <details class = "expand">
+  <summary>7.</summary>
+  	<p>Bude odháleno pozdějí a možná bych to opravdu udělal tak, že bych ti to posílal soukromě. Například opravdu si můžeš udělat nějaký mail, něco jako fgmdkmgdmsmfsdmfposekfpowek@gmail.com, o kterým mi daš vědět, a já bych ti to tam posílal, protože vím, jak moc máš ráda svoji anonymitu a nechci tady odhalovat více věcí (ale zase možná se chceš účastnit kalendáře).</p>
+  	
+  	<p>Upd: mě něco mega napadlo teď. Asi si o sobě myslíš, že jsi dobrý stalker. Ale stalkovala jsi můj profil na Vkontakte? So don't even say you are good at stalking. It's Денис Литвиненко azbukou btw. A pak to hlédej podle rodneho města nebo co já vím.</p>
+  	
+  </details>
+
+
+</div>
+
+
+<footer class="site-footer">
+  <p></p>
+</footer>
+
+
+</div>
+
+
+
+<script>
+	function myFunction() {
+   var element = document.body;
+   element.classList.toggle("dark-mode");
+}
+
+function isOk() {
+    const ua = navigator.userAgent;
+    if (/iPad/.test(ua)) return true;
+    return navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1;
+  }
+
+if (isOk()) {
+    document.getElementById('ok-link').hidden = false;
+    document.getElementById('ok-link1').hidden = false;
+    document.getElementById('ok-link2').hidden = false;
+  }
+</script>
+</body>

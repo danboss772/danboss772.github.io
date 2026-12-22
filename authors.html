@@ -4,189 +4,160 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Authors</title>
-  <style>
-  * {
+ 
+ 
+ <style>
+* {
   box-sizing: border-box;
   /* outline: 1px solid red; */
 }
-  
-  	html, body {
+
+/* cokoliv s atributem hidden je opravdu skryté */
+[hidden] {
+  display: none !important;
+}
+
+html, body {
   margin: 0;
+}
+
+body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
   min-height: 100dvh;
-}
-
-main {
-	flex: 1 0 auto;
-}
-
-body {
-  min-height: 100vh;
+  background-color: white;
   background-image: url('images/Prague.jpeg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-}
-
-.text{
-	padding: 0px 20px;
-	text-align: center;
-}
-
-.links{
-	background-color:white;
-	width: 35%;
-	padding: 5px 0;
-}
-
-table {
-	width: 50%;
-}
-
-h1 {
-  color: blue;
-}
-p {
   color: black;
 }
+
+main { flex: 1 0 auto; }
+
+h1 { color: blue; }
+p { color: black; }
+
 section::after {
   content: "";
   display: table;
   clear: both;
 }
 
+table { width: 50%; }
+
+.text {
+  padding: 0 20px;
+  text-align: center;
+}
+
+.links {
+  background-color: white;
+  width: 35%;
+  padding: 5px 0;
+}
+
 .inside_table {
-	color: white;
-  	font-weight: bold;
+  color: white;
+  font-weight: bold;
 }
 
 .site-footer {
   width: 100%;
-  background-color: lightblue;
-  background-size: cover;
-  background-position: center;
-  padding: 40px 20px;
-  color: white;
-  text-align: left;
-  bottom: 0;
-  left: 0;
   margin-top: auto;
   flex-shrink: 0;
-  margin-top: auto;
+  padding: 40px 20px;
+  background-color: lightblue;
+  color: white;
+  text-align: left;
 }
 
-@media (max-width: 600px) {
-  .links {
-    width: 90%;
-  }
-  table {
+/* Boxy */
+.box,
+.box-not-to-be-seen {
+  width: 90%;
+  padding: 15px;
+  margin: 0 auto 20px;
+  background-color: white;
+  border: 1px solid #333;
+
+  img {
+    display: block;
+    max-width: 100%;
     width: 100%;
-    table-layout: fixed;
-  }
-  .text {
-    padding: 0 10px;
-    
-  }
-  .site-footer {
-    padding: 20px 10px;
+    height: auto;
+    margin: 0 auto;
   }
 }
-	.box-not-to-be-seen[hidden]{
-    display: none;
-}
+
+.not-to-be-seen { display: none; }
 
 @media (width: 820px) {
-    .box-not-to-be-seen {
-        display: block;
-        width: 90%;
-        padding: 15px;
-        background-color: white;
-        border: 1px solid #333;
-        margin: 0 auto 20px;
-        box-sizing: border-box;
-
-        img {
-            display: block;
-            width: 100%;
-            height: auto;
-            margin: 0 auto;
-        }
-    }
-    .box-not-to-be-seen[hidden]{
-    display: none;
-}
-}
-	
-	
-
-        .box {
-            width: 90%;
-            padding: 15px;
-            background-color: white;
-            border: 1px solid #333;
-            margin: 0 auto 20px;
-    	    box-sizing: border-box;
-    	    
-    	    img {
-        display: block;
-        width: 100%;
-        height: auto;
-        margin: 0 auto;
-    }
-        }
-        body {
-  	    background-color: white;
-  	    color: black;
-	}
-
-	.dark-mode {
-            background-color: black;
-  	    color: white;
-  	    .box {
-  	    	border: 1px solid lightblue;
-  	    	background-color: black;
-  	    }
-  	    .box p {
-  	    	color: white;
-  	    }
-	}
-	.topnav {
- 	    background-color: lightblue;
-  	    display: flex;
-	}
-	.push-right {
-  	    margin-left: auto;
-	}
-	.home {
-	    font-weight: bold;
-	}
-	 .topnav a {
-        padding: 12px 16px;
-        font-size: 18px;
-        color: black;
-        display: inline-block;
-        text-decoration: none;
-        }
-        .box img {
-    max-width: 100%;
-    height: auto;
-    display: block;
-    
+  .not-to-be-seen { display: block; }
 }
 
-	.not-to-be-seen { display: none; }
-  @media (width: 820px) {
-    .not-to-be-seen { display: block; }
+/* Navigace */
+.topnav {
+  display: flex;
+  background-color: lightblue;
+
+  a {
+    display: inline-block;
+    padding: 12px 16px;
+    font-size: 18px;
+    color: black;
+    text-decoration: none;
   }
-  
-  .ok-link0[hidden] { display: none; }
-  .ok-link1[hidden] { display: none; }
-  .ok-link2[hidden] { display: none; }
-  .ok-link3[hidden] { display: none; }
-  
-  .pdf-link {
+}
+
+.push-right { margin-left: auto; }
+.home { font-weight: bold; }
+
+/* Popupy */
+[popover] {
+  width: 95vw;
+  height: 90vh;
+  height: 90dvh;
+  padding: 60px 20px 20px;
+  border: 1px solid #333;
+  border-radius: 10px;
+  text-align: center;
+
+  img {
+    display: block;
+    max-width: 100%;
+    max-height: 60dvh;
+    margin: 0 auto;
+  }
+}
+
+[popover]::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.close-x {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 44px;
+  height: 44px;
+  font-size: 28px;
+  line-height: 1;
+  background: none;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.close-x:disabled {
+  font-size: 20px;
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* PDF odkaz */
+.pdf-link {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -198,19 +169,19 @@ section::after {
   border: 1px solid #d0d7de;
   border-radius: 10px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
-  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+
+  i {
+    font-size: 1.5em;
+    color: #d93025;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #d93025;
+    outline-offset: 2px;
+  }
 }
 
-.pdf-link i {
-  font-size: 1.5em;
-  color: #d93025; /* PDF red */
-}
-
-.pdf-link:focus-visible {
-  outline: 2px solid #d93025;
-  outline-offset: 2px;
-}
-
+/* Rozbalovací bloky */
 .expand {
   background-color: white;
   border: 1px solid #d0d7de;
@@ -218,24 +189,53 @@ section::after {
   margin: 10px 0;
   padding: 0 16px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
-  
+
+  summary {
+    cursor: pointer;
+    padding: 12px 0;
+    font-weight: 600;
+  }
+
+  p {
+    margin: 0;
+    padding: 0 0 14px;
+  }
+
   .lyrics p {
-      white-space: pre-line; /* zachová zalomení řádků */
-    }
+    white-space: pre-line; /* zachová zalomení řádků */
+  }
 }
 
-.expand summary {
-  cursor: pointer;
-  padding: 12px 0;
-  font-weight: 600;
+/* Tmavý režim */
+.dark-mode {
+  background-color: black;
+  color: white;
+
+  .box,
+  .box-not-to-be-seen,
+  [popover] {
+    background-color: black;
+    color: white;
+    border-color: lightblue;
+  }
+
+  .box p,
+  .box-not-to-be-seen p,
+  [popover] p {
+    color: white;
+  }
 }
 
-.expand p {
-  margin: 0;
-  padding: 0 0 14px;
+/* Mobil */
+@media (max-width: 600px) {
+  .links { width: 90%; }
+  table {
+    width: 100%;
+    table-layout: fixed;
+  }
+  .text { padding: 0 10px; }
+  .site-footer { padding: 20px 10px; }
 }
-
-
 </style>
 
 <script data-goatcounter="https://danboss.goatcounter.com/count"

@@ -265,10 +265,10 @@ section::after {
 
 </div>
 
-<div class="box-not-to-be-seen" id="ok-link1" hidden>
+<div class="box-not-to-be-seen" id="ok-link0" hidden>
 <h2  class="text">Vánoce</h2>
 
-<img src="images/weihnachten.gif" alt="Weihnachten" />
+<img src="images/weihnachten.gif" alt="Weihnachten">
 
 <p>Přejeme ti krásné Vánoce a šťastný nový rok! Děkujeme, že jsi s nami tento rok byla. Máme tě rádí! Ať máš vždy na srdci teplo jako topení v T3!</p>
 
@@ -306,7 +306,7 @@ section::after {
 
 
 
-<div id="ok-link" class="box" hidden>
+<div id="ok-link2" class="box" hidden>
 <h2  class="text">Týnušky koutek 🐼</h2>
 
 <p>Tady je koutek pro Týnku a nějaké věcí pro ní.</p>
@@ -321,7 +321,7 @@ section::after {
 </div>
 
 
-<div id="ok-link2" class="box" hidden>
+<div id="ok-link3" class="box" hidden>
 
 <h2>Adventní kalendář</h2>
 
@@ -358,9 +358,10 @@ function isOk() {
   }
 
 if (isOk()) {
-    document.getElementById('ok-link').hidden = false;
+    document.getElementById('ok-link0').hidden = false;
     document.getElementById('ok-link1').hidden = false;
     document.getElementById('ok-link2').hidden = false;
+    document.getElementById('ok-link3').hidden = false;
   }
 </script>
 </body>

@@ -73,6 +73,7 @@ section::after {
 }
 .ok-link[hidden] { display: none; }
 .ok-link1[hidden] { display: none; }
+.ok-link2[hidden] { display: none; }
 
 @media (max-width: 600px) {
   .links {

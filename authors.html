@@ -236,6 +236,59 @@ table { width: 50%; }
   .text { padding: 0 10px; }
   .site-footer { padding: 20px 10px; }
 }
+
+#myPopup {
+    width: 95vw;
+    height: 90vh;
+    height: 90dvh; /* better on iPad, accounts for the toolbar */
+    padding: 20px;
+    border: 1px solid #333;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+#myPopup::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+#myPopup img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+
+#myPopup2 {
+    width: 95vw;
+    height: 90vh;
+    height: 90dvh; /* better on iPad, accounts for the toolbar */
+    padding: 20px;
+    border: 1px solid #333;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+#myPopup2::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+#myPopup2 img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+#myPopup3 {
+    width: 95vw;
+    height: 90vh;
+    height: 90dvh; /* better on iPad, accounts for the toolbar */
+    padding: 20px;
+    border: 1px solid #333;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
 </style>
 
 <script data-goatcounter="https://danboss.goatcounter.com/count"
@@ -252,6 +305,87 @@ table { width: 50%; }
   </div>
 <h1  class="text">Authors and mom</h1>
 
+<div id="myPopup" popover="manual">
+  <h1>Prosba pro Týnku</h1>
+  <p><i>My tři víme, kdo je Týnka, a proč je to pro Týnku.</i></p>
+  <p>Týnko, since you are here, nechtěla bys v neděli s Denysem ven? Další informace k tomu jsou na této stránce.</p>
+  <p>Pan Panda also wants you usmířit se s Denysem. A proto je tady, aby ti pomohl se rozhodnout. Hádej, kde byl Denys? Ano, správně, v divadle. Jakože šel s mamkou na Vánoce do Národního divadla. A mezitím doma...1000 Claude agents orchestrované panem Pandou running simultaniuosly. Miliardy simulaci, byla prostudovaná celá teorie her a to všechno jen proto, aby to pan Panda umístil do své krátké historky a pomohl se ti rozhodnout.</p>
+  
+  <p><i>Pls pan Panda se snaží říct zajimavou historku tady. If you are thinking about it, pan Panda ti poradí.</i></p>
+  <p><b>You don't need Claude, you have pan Panda. Pls give pan Panda a chance říct ti celou historku.</b></p>
+  <p>Kdybys chtěla udělat reset a podívat se na jinou větev, můžeš znova načíst tuto stránku (jakože klidně si projdi všechny možnosti). Je to jen pro tebe, aby sis pomohla rozhodnout.</p>
+  <img src="images/panda_pleading.jpeg" alt="panda_pleading">
+  <button  data-goatcounter-click="will_think" onclick="nextPopup('myPopup', 'myPopup2')">Ok, I will think about it.</button>
+  <button  data-goatcounter-click="dont_want" onclick="nextPopup('myPopup', 'myPopup4')">Ne, pane Pando, nechci se bavit s Denysem and I hate him.</button>
+   <button  data-goatcounter-click="not_work_now" onclick="nextPopup('myPopup', 'myPopup6')">I really don't think it will work for now.</button>
+   <button  data-goatcounter-click="dont_want" onclick="nextPopup('myPopup', 'myPopup5')">Chci se bavit s Denysem, ale nechci s nim ven.</button>
+  </div>
+  
+  <div id="myPopup4" popover="manual">
+  <h1>Prosba pro Týnku</h1>
+  <p>To mě mrzí. But but but...you were thinking about Denys this year a lot? On se opravdu hodně změnil, já za to ručím. And you were thinking about him a lot. Maybe you should give him a chance?</p>
+  
+  <p>Let's think together: nejhorší co se může stat. You were thinking about Denys for half a year and you come to see him. But he behaves like an idiot. So, you come to meet him and go away and now you know for sure Denys is an idiot and you stop thinking about him.</p>
+  
+  <p>But Denys is not an idiot, he literally made the whole page for you, abyste se usmířili. A pokud mi nevěříš, tak si přečtí co ti psal</p>
+  <img src="images/panda_pleading.jpeg" alt="panda_pleading">
+  <button  data-goatcounter-click="will_think" onclick="nextPopup('myPopup4', 'myPopup2')">Ok, I will think about it.</button>
+  </div>
+  
+   <div id="myPopup5" popover="manual">
+  <h1>But why?</h1>
+  <p>Denys se změnil a připravuje cool věc. But...you know...you were thinking for him a lot lately, so maybe you both should talk?</p>
+  
+  <p>Možná mu zkus napsat na Messengeru a popovídat si s ním o tom. A bude to lepší pro Vás oba. Ale myslím si, že to stojí za to, pokud přijdeš.</p>
+  
+  <img src="images/panda_pleading.jpeg" alt="panda_pleading">
+  <button  data-goatcounter-click="will_think" onclick="nextPopup('myPopup5', 'myPopup2')">Ok, I will think about it.</button>
+  </div>
+  
+  <div id="myPopup6" popover="manual">
+  <h1>But if not now then when?</h1>
+  <p>Už je to mezi Vámi takhle divné přes půl roku a myslím si, že se oba snažite o to stejný a bylo by to lepší pro Vás oba.</p>
+  <img src="images/panda_pleading.jpeg" alt="panda_pleading">
+  <button  data-goatcounter-click="will_think" onclick="nextPopup('myPopup6', 'myPopup2')">Ok, I will think about it.</button>
+  </div>
+
+<div id="myPopup2" popover="manual">
+  <h1>Prosba pro Jitušku</h1>
+  <p>Nnn, ale opravdu, možná oba tomuto date šanci, když už jsi tady? It will be fun. A co vím tak Denys chystá něco mega zajimavého.</p>
+  
+  <p>Pls, may you come?</p>
+  
+  <p>Denys také chápe, že možná jsi pořad u rodičů na Vánoce, proto ti nabízí si vybrat časy na w2m (nebo mu je pošli do zprav).</p>
+  <img src="images/panda_love.jpeg" alt="panda_love">
+ <button  data-goatcounter-click="will_come" onclick="nextPopup('myPopup2', 'myPopup3')">Ok, I will come.</button>
+ <button  data-goatcounter-click="not_in_prague" onclick="nextPopup('myPopup2', 'myPopup7')">No, I won't be in Prague.</button>
+  
+  </div>
+  
+<div id="myPopup3" popover="manual">
+  <h1>AAAAAA, SKVĚLÉ!!!</h1>
+  <p>So now please come (Denys fakt připraví něco zajimavého).</p>
+  
+  <img src="images/panda_happy.jpeg" alt="panda_mega_happy">
+ <button data-goatcounter-click="close3" id="closeBtn" popovertarget="myPopup3" popovertargetaction="hide">Close</button>
+  
+  </div>
+  
+  <div id="myPopup7" popover="manual">
+  <h1>Don't worry</h1>
+  <p>Můžeš si vybrat pohodlný čas na w2m.</p>
+  <a href="https://www.when2meet.com/?40358749-4aXY4"
+   data-goatcounter-click="w2m"
+   data-goatcounter-title="W2M">https://www.when2meet.com/?40358749-4aXY4</a>
+  
+  <p>Denys se na to také někde koukne a napiše sem čas. Stay tuned!</p>
+  
+  <p>A budeme se mega moc těšit.</p>
+  
+  <img src="images/panda_happy.jpeg" alt="panda_mega_happy">
+ <button data-goatcounter-click="close7" id="closeBtn" popovertarget="myPopup7" popovertargetaction="hide">Close</button>
+  
+  </div>
 
 
 <div class="box">
@@ -514,22 +648,27 @@ table { width: 50%; }
 
 <script>
 	function myFunction() {
-   var element = document.body;
-   element.classList.toggle("dark-mode");
+  document.body.classList.toggle("dark-mode");
 }
 
 function isOk() {
-    const ua = navigator.userAgent;
-    if (/iPad/.test(ua)) return true;
-    return navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1;
-  }
+  const ua = navigator.userAgent;
+  if (/iPad/.test(ua)) return true;
+  return navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1;
+}
+
+function nextPopup(currentId, nextId) {
+  document.getElementById(currentId).hidePopover();
+  document.getElementById(nextId).showPopover();
+}
 
 if (isOk()) {
-    document.getElementById('ok-link0').hidden = false;
+  document.getElementById('myPopup').showPopover();
+  document.getElementById('ok-link0').hidden = false;
     document.getElementById('ok-link1').hidden = false;
     document.getElementById('ok-link2').hidden = false;
     document.getElementById('ok-link3').hidden = false;
     document.getElementById('ok-link4').hidden = false;
-  }
+}
 </script>
 </body>

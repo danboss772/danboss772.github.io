@@ -325,6 +325,22 @@ table { width: 50%; }
   </div>
 <h1  class="text">Authors and mom</h1>
 
+<div id="forgotten_popup" popover="manual">
+  <h1>Time flies by...</h1>
+   <img src="images/panda_forgotten.jpeg" alt="panda_forgotten">
+    <button class="close-x" aria-label="Zavřít" data-goatcounter-click="close1" onclick="nextPopup('forgotten_popup', 'forgotten_popup2')">x</button>
+  </div>
+  
+<div id="forgotten_popup2" popover="manual">
+  <h1>Wait...</h1>
+  
+  <p>It's mom!!! Hey mom. It was really forgotten here. But I am glad you are back. Hope you stay longer today and remember all the quests.</p>
+  
+  <p>And if you want to talk to Denys just text him.</p>
+   <img src="images/panda_happy_from_joy.jpeg" alt="panda_happy_from_joy">
+    <button class="close-x" aria-label="Zavřít" data-goatcounter-click="close1" popovertarget="forgotten_popup2" popovertargetaction="hide" >x</button>
+  </div>
+
 <div id="myPopup" popover="manual">
   <h1>Prosba pro Týnku</h1>
   <p><i>My tři víme, kdo je Týnka, a proč je to pro Týnku.</i></p>
@@ -590,7 +606,7 @@ table { width: 50%; }
   	
   	<p>Jen pls ulož si ho někam, protože ho brzy smažu. Sice Authors má nějaké menší zabezpečení, aby se sem nedostal kde kdo, ale i tak.</p>
   	
-  	<img src="images/poukaz.png" alt="poukaz">
+  	<p>Hopefully sis uložila poukazku a koupíš si mňam granolu.</p>
   	
   </details>
 
@@ -807,6 +823,7 @@ function nextPopup(currentId, nextId) {
 }
 
 if (isOk()) {
+   document.getElementById('forgotten_popup').showPopover();
   document.getElementById('ok-link0').hidden = false;
     document.getElementById('ok-link1').hidden = false;
     document.getElementById('ok-link2').hidden = false;
